@@ -84,7 +84,7 @@ progress::-webkit-progress-bar{background:#d8e4db}progress::-webkit-progress-val
 </defs></svg>
 <div id="library">
 <header class="mast"><div class="wrap">
-<div class="brand"><svg class="ball" aria-hidden="true"><use href="#dot"/></svg>Pickleball <span class="demo">İNCELEME</span></div>
+<div class="brand"><svg class="ball" aria-hidden="true"><use href="#dot"/></svg>Pickleball <span class="demo">DEMO</span></div>
 <button type="button" class="how" id="helpBtn" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.4 9a2.7 2.7 0 0 1 5.3.5c0 2.2-2.7 2.3-2.7 4.3m0 3h.01"/></svg>Nasıl oynanır?</button>
 </div></header>
 <main class="wrap layout">
@@ -246,7 +246,7 @@ self.onmessage=async({data})=>{
 }
 </script>
 <script>'use strict';
-const packets={"kort":"kort-1baf1aaf0.bin","s1":"s1-e2ab44af7.bin","s2":"s2-5484a28c7.bin","s3":"s3-930e7d342.bin","s4":"s4-2d52b3328.bin","s5":"s5-d7db25b3a.bin","s8":"s8-798b5c2a2.bin","s10":"s10-12a10ea1e.bin","s12":"s12-56a82b3b5.bin","s13":"s13-69e1e686b.bin","s15":"s15-cd66e356c.bin"},sceneBits={"1":1,"2":2,"3":4,"4":8,"5":16,"8":32,"10":64,"12":8,"13":256,"15":16};
+const packets={"kort":"kort-1baf1aaf0.bin","s1":"s1-d8106ffd7.bin","s2":"s2-a4b50b2b0.bin","s3":"s3-f4150b6c4.bin","s4":"s4-2d52b3328.bin","s5":"s5-212348985.bin","s8":"s8-29a681e47.bin","s10":"s10-70b5a41f8.bin","s12":"s12-ffa136498.bin","s13":"s13-b50f4cd9b.bin","s15":"s15-b2641abb6.bin"},sceneBits={"1":1,"2":2,"3":4,"4":8,"5":16,"8":32,"10":64,"12":8,"13":256,"15":16};
 const el=id=>document.getElementById(id), entries=[...document.querySelectorAll('.scene')],ids=entries.map(a=>Number(a.dataset.num)),key='pickleball-tempo-29-8-34-5-25:'+location.pathname;
 const help=el('help'),homeName=document.title;
 el('helpBtn').onclick=()=>help.showModal();
